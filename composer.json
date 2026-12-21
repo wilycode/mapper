@@ -1,6 +1,6 @@
 {
     "name": "wilycode/mapper",
-    "description": "Map arrays and objects to typed PHP DTOs through their constructors.",
+    "description": "Reusable mapper classes for converting arrays and objects into typed PHP DTOs.",
     "homepage": "https://github.com/wilycode/mapper",
     "type": "library",
     "license": "MIT",

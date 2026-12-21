@@ -1,13 +1,21 @@
 # WilyCode Mapper
 
-Map arrays, database rows and objects to typed PHP DTOs. The mapper calls the
-constructor, so promoted properties, default arguments and readonly classes work
-without setters.
+**A collection of reusable PHP classes for mapping arrays, database rows, and
+objects into typed DTOs.** Supports constructor-based hydration, nested DTOs and
+collections, naming conventions, and attributes for explicit source paths.
 
 **PHP 8.4–8.x** · **No runtime dependencies** · [MIT](LICENSE)
 
-> Part of WilyCode: independent, reusable PHP components with separate
-> repositories, releases and Composer installations.
+Install the Composer package and use the mapper classes your application needs.
+PSR-4 autoloading loads each class on demand.
+
+> ### WilyCode PHP Ecosystem
+>
+> Part of the **[WilyCode PHP Ecosystem](https://github.com/wilycode/wilycode)** —
+> independent, reusable PHP components, each with its own repository, versions,
+> and Composer package.
+>
+> **[Explore all WilyCode packages →](https://github.com/wilycode/wilycode)**
 
 [Installation](#installation) · [Naming](#naming-and-source-objects) ·
 [Collections](#nested-dtos-and-collections) · [Conversions](#conversion-rules) ·
